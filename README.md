@@ -76,8 +76,8 @@ I build production-ready cross-platform applications for Android and iOS, along 
 ## Engineering Achievements
 
 - Delivered **15+ Flutter applications**.
-- Achieved **35% performance improvement** through application and rendering optimization.
-- Improved issue-resolution efficiency by **50%** through structured debugging and troubleshooting practices.
+- Achieved **70% performance improvement** through application and rendering optimization.
+- Improved issue-resolution efficiency by **60%** through structured debugging and troubleshooting practices.
 - Reduced the CI/CD release cycle from **5 days to 1 day** through release automation using tools including Codemagic, Fastlane, and GitHub Actions.
 
 ## Tools & Delivery
@@ -86,7 +86,7 @@ Flutter · Dart · Android Studio · VS Code · Xcode · Git · GitHub Actions �
 
 ## Professional Links
 
-- **Portfolio:** [this-sunil.github.io](https://this-sunil.github.io/)
+- **Portfolio:** [https://farmer-brand.netlify.app/resume](https://farmer-brand.netlify.app/resume)
 - **GitHub:** [github.com/this-sunil](https://github.com/this-sunil)
 - **LinkedIn:** [linkedin.com/in/sunilshedge](https://www.linkedin.com/in/sunilshedge/)
 
