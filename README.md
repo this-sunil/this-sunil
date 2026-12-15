@@ -86,7 +86,7 @@ Flutter · Dart · Android Studio · VS Code · Xcode · Git · GitHub Actions �
 
 ## Professional Links
 
-- **Portfolio:** [https://farmer-brand.netlify.app/resume](https://farmer-brand.netlify.app/resume)
+- **Portfolio:** [https://farmer-brand.netlify.app/](https://farmer-brand.netlify.app/)
 - **GitHub:** [github.com/this-sunil](https://github.com/this-sunil)
 - **LinkedIn:** [linkedin.com/in/sunilshedge](https://www.linkedin.com/in/sunilshedge/)
 
