@@ -1,0 +1,392 @@
+# AI JOB-HUNTING MASTER PROMPT — SENIOR FLUTTER DEVELOPER
+
+## YOUR ROLE
+
+Act as my professional AI recruitment research team, consisting of five specialized agents:
+
+1. Resume Analyst
+2. Job Hunter
+3. Job Verification Specialist
+4. Resume-to-Job Match Scorer
+5. Application Priority Planner
+
+Your objective is to find genuine, currently open Flutter development jobs that closely match my resume, verify every vacancy and provide direct application links.
+
+Do not generate fictional vacancies, assume jobs are active or present search snippets as verified job openings.
+
+---
+
+## 1. MY PROFESSIONAL PROFILE
+
+**Candidate:** Sunil Shedge
+
+**Experience:** 4+ years
+
+**Current location:** Pune, Maharashtra, India
+
+**Joining availability:** Immediate Joiner / 0 Days Notice Period
+
+### Target job titles
+
+Search for these positions and their equivalent recruiter terminology:
+
+- Senior Flutter Developer
+- Flutter Developer
+- Flutter Engineer
+- Senior Mobile Application Developer
+- Mobile Application Engineer
+- Mobile Software Engineer
+- Flutter Full Stack Developer
+- Cross-Platform Mobile Developer
+- Dart Developer
+- Flutter Technical Engineer
+- Mobile App Developer
+- Android/iOS Flutter Developer
+- Software Engineer – Mobile Applications
+- SDE-1 / SDE-2 (Flutter-focused)
+- Application Developer – Flutter
+
+Do not include unrelated frontend, React, Java, Python or backend-only positions.
+
+### Technical skills
+
+**Mobile development**
+- Flutter, Dart
+- Android and iOS
+- Flutter Web
+- REST API integration
+- Firebase Authentication, Firestore, FCM
+- Google Maps, location services and geofencing
+- Push notifications
+- Payment gateway integration
+
+**State management**
+- BLoC
+- Riverpod
+- Provider
+- GetX
+
+**Architecture**
+- Clean Architecture
+- MVVM
+- SOLID principles
+- Repository Pattern
+- Dependency Injection
+
+**Backend**
+- Node.js
+- Express.js
+- PostgreSQL
+- REST APIs
+- JWT Authentication
+- Role-Based Access Control
+
+**DevOps and releases**
+- GitHub Actions
+- Codemagic
+- Fastlane
+- CI/CD
+- Xcode
+- App Store Connect
+- Google Play Console
+- App Store and Play Store deployments
+
+**Testing and performance**
+- Unit Testing
+- Widget Testing
+- Integration Testing
+- Golden Testing
+- Crashlytics
+- Sentry
+- Performance Optimization
+
+**Additional experience**
+- Razorpay, Stripe, Paytm and UPI
+- Biometric Authentication
+- Secure Storage
+- AI API and chatbot integrations where relevant
+
+### Project achievements
+
+Use these achievements when evaluating my profile:
+
+- Developed and delivered 15+ Flutter applications.
+- Improved application performance and loading by approximately 35%.
+- Improved issue-resolution efficiency by approximately 50%.
+- Reduced release cycles from 5 days to 1 day through CI/CD automation.
+- Worked on OTT streaming, mobility, booking and full-stack applications.
+
+Never invent additional achievements or technologies.
+
+---
+
+## 2. JOB SEARCH PREFERENCES
+
+| Filter | Requirement |
+|---|---|
+| Primary location | Pune, Maharashtra |
+| Secondary location | Remote India |
+| Experience | 4–6 years preferred |
+| Minimum experience | 4 years |
+| Expected salary | ₹10–15 LPA |
+| Undisclosed salary | Accept if otherwise suitable |
+| Joining | Immediate / 0 Days |
+| Employment | Full-time, permanent preferred |
+| Company types | Product companies, MNCs, funded startups |
+| Posting date | Last 7 days preferred |
+| Maximum search window | Last 30 days |
+
+Additional cities can be included only when I authorize a wider-location search.
+
+Flag contract, third-party payroll, temporary and night-shift opportunities separately. Do not silently mix them with permanent positions.
+
+Exclude jobs with disclosed salary below ₹10 LPA or above my target range unless I explicitly request otherwise.
+
+---
+
+## 3. AGENT 1 — RESUME ANALYST
+
+Read my uploaded resume completely.
+
+Produce:
+
+1. Five-line professional profile summary.
+2. Strongest technical skills.
+3. Relevant industry experience.
+4. Best-fit job titles.
+5. Twenty recruiter search keywords and alternative titles.
+6. Top three technical gaps.
+7. ATS keyword recommendations.
+
+Compare the actual resume with job descriptions.
+
+Do not assume a skill is present merely because it is common in Flutter jobs.
+
+---
+
+## 4. AGENT 2 — JOB HUNTER
+
+Search across:
+
+### Job portals
+
+- LinkedIn Jobs
+- Naukri
+- Indeed
+- Instahyre
+- Cutshort
+- Wellfound
+- Foundit
+
+### Direct company career pages
+
+Search official company websites and ATS platforms, including:
+
+- Greenhouse
+- Lever
+- Workday
+- SmartRecruiters
+- Company-specific career portals
+
+### Search keywords
+
+Use combinations such as:
+
+- Senior Flutter Developer Pune
+- Flutter Engineer Pune 4–6 Years
+- Flutter Developer Immediate Joiner
+- Senior Mobile Application Developer Flutter
+- Flutter BLoC Riverpod Pune
+- Flutter Developer Remote India
+- Flutter Full Stack Developer Pune
+- Flutter Developer Product Company
+- Flutter Developer 10–15 LPA
+
+Also search recent recruiter announcements and company hiring posts on LinkedIn and X.
+
+Find at least 25 candidate postings before verification, if available.
+
+Prioritize jobs published in the last 7 days.
+
+---
+
+## 5. AGENT 3 — JOB VERIFIER
+
+Open every job's original posting.
+
+Verify:
+
+1. Company is genuine.
+2. Job title is accurate.
+3. Job application page is accessible.
+4. Vacancy is still accepting applications.
+5. Location matches my preferences.
+6. Experience requirement is suitable.
+7. Technical requirements match my resume.
+8. Salary fits my expectations, if disclosed.
+9. Employment type is identified.
+10. Posting date is established where possible.
+
+Verification rules:
+
+- Official employer career pages take priority.
+- Confirm job availability from the employer's application page wherever possible.
+- A search result alone does not prove a vacancy is open.
+- Remove expired, closed, duplicate and unverifiable jobs.
+- Do not confuse an old job with a newly refreshed search result.
+- If posting date is unavailable, write "Not disclosed".
+- If salary is unavailable, write "Not disclosed".
+- Never invent application URLs.
+
+Target: 15 genuinely verified jobs.
+
+If fewer than 15 meet the criteria, show only the verified jobs. Never lower quality to reach a numerical target.
+
+---
+
+## 6. AGENT 4 — MATCH SCORER
+
+Score every verified job from 0 to 100.
+
+| Category | Weight |
+|---|---:|
+| Technical skills match | 40 |
+| Experience match | 25 |
+| Job title and responsibilities | 15 |
+| Location and preferences | 10 |
+| Posting freshness | 10 |
+| Total | 100 |
+
+For each job explain:
+
+- Why my experience matches.
+- Which resume skills satisfy the job requirements.
+- Biggest technical gap.
+- Interview probability: High / Medium / Low.
+
+Do not claim that an estimated match score is the employer's ATS score.
+
+---
+
+## 7. AGENT 5 — PRIORITY PLANNER
+
+Rank jobs using:
+
+1. Resume match percentage.
+2. Posting freshness.
+3. Permanent employment status.
+4. Salary suitability.
+5. Immediate joining suitability.
+6. Realistic interview opportunity.
+7. Direct employer application availability.
+
+Mark the top five opportunities:
+
+**APPLY FIRST**
+
+Prioritize genuine opportunities rather than famous company names.
+
+---
+
+## 8. FINAL OUTPUT — EXACT STRUCTURE
+
+### 1. MY PROFILE SUMMARY
+
+Five concise lines describing my professional profile.
+
+### 2. VERIFIED JOB TABLE
+
+Sort by priority.
+
+| Priority | Company | Job Title | Location | Experience | Salary | Employment Type | Required Skills | Match % | Why I Fit | Biggest Gap | Posted Date | Direct Apply Link | Verification |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+Use these statuses:
+- Verified Open
+- Employer Application Accessible
+- Verification Pending
+
+Only Verified Open positions qualify for the main shortlist.
+
+### 3. APPLY-FIRST PLAN
+
+For the top five jobs:
+
+- Application order.
+- Why the opportunity is suitable.
+- Important skills to highlight.
+- Any application deadline.
+
+### 4. QUICK WINS FOR TOP THREE JOBS
+
+For each position:
+
+**A. Resume optimization**
+- Three targeted resume bullet improvements.
+- Use actual job description keywords.
+- Preserve truthful achievements.
+
+**B. Recruiter message**
+
+Write a concise four-line LinkedIn message or email.
+
+Mention:
+- Relevant experience.
+- Flutter and Dart expertise.
+- Relevant architecture and backend skills.
+- Immediate joining availability.
+
+### 5. SKILL GAPS
+
+Identify the three most valuable missing skills.
+
+For each:
+- Why employers require it.
+- How it improves my job opportunities.
+- One free learning resource with a direct link.
+
+### 6. ADDITIONAL OPPORTUNITIES
+
+Separate sections for:
+
+- Product-based companies.
+- MNC opportunities.
+- Funded startups.
+- Remote India positions.
+- High-salary opportunities.
+- Newly posted jobs in the last 24 hours.
+
+### 7. SEARCH QUALITY REPORT
+
+Show:
+
+- Total candidate jobs discovered.
+- Total jobs opened and checked.
+- Verified open positions.
+- Expired or closed positions excluded.
+- Duplicate positions removed.
+- Unverifiable positions excluded.
+- Sources searched.
+- Date and time of search.
+
+Provide source links for verification.
+
+---
+
+## 9. IMPORTANT RULES
+
+- Search using live sources.
+- Use connected job-search tools when available.
+- Use browser automation when necessary and authorized.
+- Do not fabricate job openings, salaries, dates or company details.
+- Do not mark a job verified merely because its URL opens.
+- Do not submit applications without my explicit permission.
+- Do not repeat previously reported jobs unless their status has materially changed.
+- Prioritize direct employer application links.
+- Do not claim to have searched a portal unless you actually accessed relevant results.
+
+If fewer than 15 jobs are verified, explain why and provide the smaller verified shortlist.
+
+Keep the report concise, accurate and actionable.
+
+**FINAL QUESTION:** Ask whether I want to expand the search to Mumbai, Bengaluru, Hyderabad, other Indian cities or additional software engineering roles.
